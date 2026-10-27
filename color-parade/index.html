@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Парад цвета — фестиваль музыки, общения и ярких красок в духе Холи.">
+  <title>Парад цвета — фестиваль музыки и красок</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <input class="theme-input" type="radio" name="theme" id="t-pink" aria-label="Розовая тема" checked>
+  <input class="theme-input" type="radio" name="theme" id="t-blue" aria-label="Голубая тема">
+  <input class="theme-input" type="radio" name="theme" id="t-yellow" aria-label="Жёлтая тема">
+
+  <div class="page">
+    <header class="header shell">
+      <a class="brand" href="#top" aria-label="Парад цвета — на главную">
+        <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="31" cy="38" r="25" fill="#00AEEF"/>
+          <circle cx="89" cy="38" r="25" fill="#EC008C"/>
+          <circle cx="60" cy="82" r="25" fill="#FFF200"/>
+          <circle cx="60" cy="60" r="23" fill="#181818"/>
+        </svg>
+        <span>ПАРАД<br>ЦВЕТА</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">О фестивале</a>
+        <a href="#events">События</a>
+        <a href="#merch">Мерч</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="button button-small" href="#events">Билеты <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <section class="hero shell" id="top" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true"><img src="assets/images/flag_2_scribble.png" alt=""></div>
+        <div class="theme-switch" role="group" aria-label="Цветовая тема">
+          <span>Тема</span>
+          <label for="t-pink" class="dot dot-pink" title="Розовая тема"><span class="sr-only">Розовая</span></label>
+          <label for="t-blue" class="dot dot-blue" title="Голубая тема"><span class="sr-only">Голубая</span></label>
+          <label for="t-yellow" class="dot dot-yellow" title="Жёлтая тема"><span class="sr-only">Жёлтая</span></label>
+        </div>
+        <div class="hero-copy">
+          <p class="kicker">Фестиваль музыки, общения и ярких красок</p>
+          <h1 id="hero-title">ПАРАД<br>ЦВЕТА</h1>
+          <p class="hero-lead">Встречаемся, слушаем музыку, танцуем и наполняем день цветом — вместе с друзьями и новыми знакомыми.</p>
+          <a class="button" href="#what">Что вас ждёт <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <div class="ticker" aria-label="Цвет, музыка, люди">
+        <span>ЦВЕТ • МУЗЫКА • ЛЮДИ • ЦВЕТ • МУЗЫКА • ЛЮДИ • ЦВЕТ • МУЗЫКА • ЛЮДИ</span>
+      </div>
+
+      <section class="section shell" id="what" aria-labelledby="what-title">
+        <p class="kicker">Один день. Тысячи оттенков.</p>
+        <h2 id="what-title">Что вас ждёт</h2>
+        <div class="feature-grid">
+          <article class="feature feature-cyan">
+            <span class="feature-number">01</span>
+            <h3>Общий зал красок</h3>
+            <p>Поднимаем руки — и над толпой вырастает облако цвета.</p>
+          </article>
+          <article class="feature feature-magenta">
+            <span class="feature-number">02</span>
+            <h3>Музыка и движение</h3>
+            <p>Танцуем, подпеваем и находим свой ритм.</p>
+          </article>
+          <article class="feature feature-yellow">
+            <span class="feature-number">03</span>
+            <h3>Кадры на память</h3>
+            <p>Собираем друзей в кадре и ловим самые яркие моменты.</p>
+          </article>
+        </div>
+        <p class="section-note">Приходи за впечатлениями. Уходи в новых цветах.</p>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="shell about-grid">
+          <div class="about-copy">
+            <p class="kicker">О фестивале</p>
+            <h2 id="about-title">Цвет объединяет</h2>
+            <p class="lead">«Парад цвета» — пространство, где не нужно соблюдать дистанцию между сценой и зрителем. Музыка, движение и цветной порошок создают общий праздник.</p>
+            <p>Можно прийти с друзьями или познакомиться с новыми людьми прямо на площадке. Главное — быть готовым к ярким кадрам и одежде, на которой останется история этого дня.</p>
+          </div>
+          <div class="photo-stack" aria-label="Фотографии фестиваля">
+            <figure class="photo photo-back"><img src="assets/images/festival.jpg" alt="Участники фестиваля среди разноцветных облаков порошка" loading="lazy"></figure>
+            <figure class="photo photo-front"><img src="assets/images/festival.jpg" alt="Толпа на фестивале красок" loading="lazy"></figure>
+            <span class="spark" aria-hidden="true">✳</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="events" aria-labelledby="events-title">
+        <div class="section-heading">
+          <div><p class="kicker">Впечатления</p><h2 id="events-title">События</h2></div>
+          <p>Три повода оказаться внутри праздника, а не наблюдать со стороны.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <img src="assets/images/festival.jpg" alt="Облака цветного порошка над участниками" loading="lazy">
+            <div class="card-body"><span class="tag">Общий праздник</span><h3>Зал красок</h3><p>Синхронный запуск цветного порошка объединяет всю площадку в одну яркую картину.</p><a class="text-link" href="#contacts">Узнать о билетах <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="card">
+            <img src="assets/images/wall.jpg" alt="Яркие плакаты фестиваля на стене" loading="lazy">
+            <div class="card-body"><span class="tag">Музыка</span><h3>Живая сцена</h3><p>Музыка задаёт ритм дня: от первых встреч до общего финального танца.</p><a class="text-link" href="#contacts">Узнать о билетах <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="card">
+            <img src="assets/images/flag_2_scribble.png" alt="Цветной росчерк — элемент айдентики фестиваля" loading="lazy">
+            <div class="card-body"><span class="tag">Вместе</span><h3>Творческие зоны</h3><p>Фотографии, рисунки и фирменная графика помогают унести часть фестиваля с собой.</p><a class="text-link" href="#contacts">Узнать о билетах <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="merch" id="merch" aria-labelledby="merch-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="kicker">Фирменная коллекция</p><h2 id="merch-title">Мерч</h2></div>
+            <p>Знак, флаги и CMYK-графика переходят с экрана на вещи.</p>
+          </div>
+          <div class="merch-layout">
+            <figure class="merch-photo"><img src="assets/images/merch.jpg" alt="Шоппер, стакан, стикеры и бейдж с айдентикой Парада цвета" loading="lazy"></figure>
+            <div class="merch-list">
+              <article><span>01</span><div><h3>Шоппер</h3><p>Большой росчерк на кремовой основе.</p></div></article>
+              <article><span>02</span><div><h3>Стакан</h3><p>Знак фестиваля из четырёх кругов.</p></div></article>
+              <article><span>03</span><div><h3>Бейдж участника</h3><p>Фирменная графика и цветной шнурок.</p></div></article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+      <div class="shell footer-grid">
+        <div class="footer-title"><p class="kicker">До встречи в цвете</p><h2>ПАРАД<br>ЦВЕТА</h2></div>
+        <div>
+          <h3>О проекте</h3>
+          <p>Концепт фестиваля: проведение события и продажа билетов не планируются.</p>
+          <a class="text-link" href="https://figma.com/design/zFGCJKaBusfMvKccvAeMMx/Shanayev">Макет в Figma <span aria-hidden="true">↗</span></a>
+        </div>
+        <div>
+          <h3>Об авторе</h3>
+          <p>Учебный проект Эмиля Шанаева<br>Группа БРИЦП262<br>1 модуль, 2026</p>
+        </div>
+      </div>
+      <div class="shell footer-bottom"><span>Фестиваль музыки, общения и ярких красок</span><a href="#top">Наверх ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>
