@@ -6,7 +6,14 @@
 
 ## Ссылка на сайт
 
-https://git.shanaty.ru/pub/design_hse_study/color-parade/
+- [GitHub Pages](https://emil28092005.github.io/Design_HSE_Study/color-parade/) — основной сайт.
+- [Gitea Pages](https://git.shanaty.ru/pub/design_hse_study/color-parade/) — зеркало.
+
+## Материалы проекта
+
+- [Полное портфолио HSE Design](https://hsedesign.ru/project/23cb70054481481dbf69833b70e4b49e)
+- [Студенческое портфолио ВШЭ, 2 модуль](https://portfolio.hse.ru/project/329136)
+- [Исходники в Figma](https://www.figma.com/design/zFGCJKaBusfMvKccvAeMMx/Shanayev?node-id=0-1)
 
 Страница статическая: сборки нет, всё лежит в `index.html`, `styles.css` и
 `assets/`. Чтобы открыть локально, достаточно запустить в папке проекта
