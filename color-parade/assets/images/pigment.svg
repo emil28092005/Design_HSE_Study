@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 146">
+  <defs>
+    <pattern id="spots" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.6"/></pattern>
+  </defs>
+  <g fill="#ec008c">
+    <path d="M94 82Q99 56 50 47L74 45L47 17L84 33L84 5L100 27L135 6L127 27L165 21L133 44L148 53L116 55L137 80Z"/>
+    <circle cx="40" cy="38" r="4"/><circle cx="64" cy="9" r="5"/><circle cx="153" cy="9" r="3"/>
+    <circle cx="170" cy="41" r="5"/><circle cx="146" cy="70" r="4"/><circle cx="161" cy="62" r="2"/>
+  </g>
+  <g transform="rotate(18 80 89)" stroke="#000" stroke-width="4" stroke-linejoin="round">
+    <path d="M34 61Q73 64 117 46L111 67L120 122L43 137L42 81Z" stroke="#fff" stroke-width="10"/>
+    <path d="M34 61Q73 64 117 46L111 67L120 122L43 137L42 81Z" fill="#ec008c"/>
+    <path d="M41 73L113 58M45 127L116 112M39 65L57 66M47 90L45 79L64 72M94 117L111 104L109 84" fill="none"/>
+    <path d="M42 78L68 72L56 96L54 124L45 130ZM81 119L108 89L115 118Z" fill="url(#spots)" stroke="none"/>
+    <path d="M59 92L74 88L70 73L83 82L92 73L90 91L102 94L89 99L90 109L79 102L70 115L70 100Z" fill="#fff200" stroke-width="3"/>
+  </g>
+  <path fill="#fff" d="M115 24L106 48L110 25Z M136 35L118 44L134 31Z M22 75L13 94L4 83Z"/>
+</svg>

@@ -1,144 +1,221 @@
 <!doctype html>
-<!-- ИИ: каркас разметки и секции собраны с ИИ (GPT Astra), дальше правил вручную. Запись №1 в README -->
 <html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Парад цвета — фестиваль музыки, общения и ярких красок в духе Холи.">
   <title>Парад цвета — фестиваль музыки и красок</title>
+  <meta name="description" content="Живая сцена, творческие зоны и общий залп цветного порошка. «Парад цвета» — концепция фестиваля в духе Холи.">
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bryzgi.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <a class="skip-link" href="#main">К содержанию</a>
-  <div class="page">
-    <header class="header shell">
-      <a class="brand" href="#top" aria-label="Парад цвета — на главную">
-        <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true">
-          <circle cx="31" cy="38" r="25" fill="#00AEEF"/>
-          <circle cx="89" cy="38" r="25" fill="#EC008C"/>
-          <circle cx="60" cy="82" r="25" fill="#FFF200"/>
-          <circle cx="60" cy="60" r="23" fill="#181818"/>
+<body id="top">
+  <!-- Версия второго модуля. Дизайн страницы, SVG и код выполнены с ИИ, см. README.md. -->
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="mast">
+    <a href="#top" class="brand" aria-label="Парад цвета, в начало">
+      <img class="mark" src="assets/images/mark.svg" width="120" height="120" alt="">
+      <span>Парад<br>цвета</span>
+    </a>
+    <nav aria-label="По странице">
+      <a href="#about">О фестивале</a>
+      <a href="#program">Программа</a>
+      <a href="#merch">Мерч</a>
+    </nav>
+    <label class="throw">
+      <input type="checkbox" id="paint" aria-controls="title" autocomplete="off">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M16 10C11 3 9 5 12 13C14 18 0 11 3 17C5 21 11 18 11 22C11 27 2 28 6 31C10 34 14 24 16 28C18 31 17 39 21 38C25 37 20 27 25 27C29 27 33 37 35 32C36 29 27 25 30 22C32 20 40 21 39 17C38 13 28 19 28 14C27 9 33 6 30 4C26 3 25 14 21 10C19 8 20 1 17 1C14 1 19 12 16 10Z"/>
+        <circle cx="35" cy="8" r="2"/><circle cx="6" cy="7" r="2"/><circle cx="11" cy="36" r="1.8"/>
+      </svg>
+      <span class="dry">Бросить краску</span><span class="wet">Смыть краску</span>
+    </label>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="scene" aria-hidden="true">
+        <div class="powder"></div>
+        <img class="ribbon left" src="assets/images/flag_2_scribble.png" width="2777" height="2048" alt="">
+        <img class="ribbon right" src="assets/images/flag_2_scribble.png" width="2777" height="2048" alt="">
+      </div>
+      <h1 id="title"><span>Парад</span> <span>цвета</span></h1>
+      <p>Фестиваль музыки и красок</p>
+      <a class="go" href="#program">
+        Смотреть программу
+        <svg width="25" height="25" viewBox="0 0 28 28" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2.8" d="M14 2v22M4 14l10 10 10-10"/>
         </svg>
-        <span>ПАРАД<br>ЦВЕТА</span>
       </a>
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="#about">О фестивале</a>
-        <a href="#events">События</a>
-        <a href="#merch">Мерч</a>
-        <a href="#contacts">Контакты</a>
-      </nav>
-      <a class="button button-small" href="#events">Билеты <span aria-hidden="true">↗</span></a>
-    </header>
-
-    <main id="main">
-      <section class="hero shell" id="top" aria-labelledby="hero-title">
-        <div class="hero-art" aria-hidden="true"><img src="assets/images/flag_2_scribble.png" alt=""></div>
-        <div class="hero-copy">
-          <p class="kicker">Фестиваль музыки, общения и ярких красок</p>
-          <h1 id="hero-title">ПАРАД<br>ЦВЕТА</h1>
-          <p class="hero-lead">Встречаемся, слушаем музыку, танцуем и наполняем день цветом — вместе с друзьями и новыми знакомыми.</p>
-          <a class="button" href="#what">Что вас ждёт <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-
-      <div class="ticker" aria-label="Цвет, музыка, люди">
-        <span>ЦВЕТ • МУЗЫКА • ЛЮДИ • ЦВЕТ • МУЗЫКА • ЛЮДИ • ЦВЕТ • МУЗЫКА • ЛЮДИ</span>
+    </section>
+    <section id="about" class="about" aria-label="О фестивале">
+      <div class="story">
+        <h2>Раз, два, три!</h2>
+        <p>«Парад цвета»&nbsp;— фестиваль в&nbsp;духе Холи. По&nbsp;сигналу со&nbsp;сцены все разом подбрасывают в&nbsp;воздух цветной порошок.</p>
+        <p>На пару секунд за облаком краски не&nbsp;видно даже тех, кто стоит рядом. Зато слышно, как они подпевают.</p>
       </div>
+      <svg class="flags" viewBox="0 0 650 490" aria-hidden="true">
+        <defs>
+          <clipPath id="cloth">
+            <path d="M225 68C346 -25 466 122 613 45L548 315C427 377 280 245 166 328Z"/>
+          </clipPath>
+          <pattern id="weave" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+            <circle cx="4" cy="4" r="2.3"/>
+          </pattern>
+        </defs>
+        <g stroke="#000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M298 505L171 159"/>
+          <path stroke="#fff" stroke-width="2" d="M295 504L171 166"/>
+          <path stroke-width="6" fill="#00aeef" d="M177 177Q139 173 99 215T2 240L55 378C135 410 157 319 230 324Z"/>
+          <path fill="url(#weave)" stroke="none" d="M141 185Q177 223 152 303L61 377C130 402 163 327 225 326L177 178Z"/>
+          <g transform="translate(48 252) rotate(-17)" stroke-width="3">
+            <circle cx="35" cy="28" r="25" fill="#00aeef"/>
+            <circle cx="93" cy="28" r="25" fill="#ec008c"/>
+            <circle cx="64" cy="72" r="25" fill="#fff200"/>
+            <circle cx="64" cy="50" r="23"/>
+          </g>
+          <path d="M123 502L231 40"/>
+          <path d="M122 491L227 41" stroke="#fff" stroke-width="2"/>
+          <g clip-path="url(#cloth)" stroke="none">
+            <path fill="#fff" d="M150 0H635V363H150Z"/>
+            <image href="assets/images/flag_2_scribble.png" x="215" y="28" width="416" height="307" transform="skewX(-12)"/>
+            <path fill="url(#weave)" d="M228 54L269 23L197 330L157 338Z M377 31Q389 117 289 315L307 318Q394 127 415 25Z M543 76L639 19L549 332L438 333Q521 290 543 76Z"/>
+          </g>
+          <path fill="none" stroke-width="8" d="M225 68C346 -25 466 122 613 45L548 315C427 377 280 245 166 328Z"/>
+          <path stroke-width="0" d="M216 97Q254 64 291 63Q249 71 211 119Z M182 265L240 259L177 277Z M455 292Q489 295 524 279L524 287Q498 298 455 292Z M306 289L350 178L316 291Z"/>
+          <path stroke-width="6" d="M90 150L60 132M114 136L97 92M140 128L147 107M579 327L604 318M572 350L622 359M563 372L574 386"/>
+        </g>
+      </svg>
+    </section>
 
-      <section class="section shell" id="what" aria-labelledby="what-title">
-        <p class="kicker">Один день. Тысячи оттенков.</p>
-        <h2 id="what-title">Что вас ждёт</h2>
-        <div class="feature-grid">
-          <article class="feature feature-cyan">
-            <span class="feature-number">01</span>
-            <h3>Общий зал красок</h3>
-            <p>Поднимаем руки — и над толпой вырастает облако цвета.</p>
-          </article>
-          <article class="feature feature-magenta">
-            <span class="feature-number">02</span>
-            <h3>Музыка и движение</h3>
-            <p>Танцуем, подпеваем и находим свой ритм.</p>
-          </article>
-          <article class="feature feature-yellow">
-            <span class="feature-number">03</span>
-            <h3>Кадры на память</h3>
-            <p>Собираем друзей в кадре и ловим самые яркие моменты.</p>
-          </article>
-        </div>
-        <p class="section-note">Приходи за впечатлениями. Уходи в новых цветах.</p>
-      </section>
+    <section class="program" id="program" aria-labelledby="lineup">
+      <h2 id="lineup">Программа</h2>
+      <details open>
+        <summary>
+          <img src="assets/images/speaker.svg" alt="" width="180" height="146">
+          <span>Живая сцена</span>
+        </summary>
+        <p>В первых рядах слышен каждый удар барабана. Чуть дальше от&nbsp;сцены больше места для танцев. На&nbsp;последней песне танцуем все вместе.</p>
+      </details>
+      <details>
+        <summary>
+          <img src="assets/images/pigment.svg" alt="" width="180" height="146">
+          <span>Зал красок</span>
+        </summary>
+        <p>Выбери цвет и дождись отсчёта. Хочешь увидеть, как смешиваются краски? Отойди на край площадки. А&nbsp;в&nbsp;центре ты&nbsp;окажешься прямо внутри облака.</p>
+      </details>
+      <details>
+        <summary>
+          <img src="assets/images/camera.svg" alt="" width="180" height="146">
+          <span>Творческие зоны</span>
+        </summary>
+        <p>Собери друзей для двух снимков в&nbsp;одной позе. Первый сделайте до&nbsp;залпа красок, второй&nbsp;— сразу после. А&nbsp;потом нарисуйте друг друга по&nbsp;памяти.</p>
+      </details>
+    </section>
 
-      <section class="about" id="about" aria-labelledby="about-title">
-        <div class="shell about-grid">
-          <div class="about-copy">
-            <p class="kicker">О фестивале</p>
-            <h2 id="about-title">Цвет объединяет</h2>
-            <p class="lead">«Парад цвета» — пространство, где не нужно соблюдать дистанцию между сценой и зрителем. Музыка, движение и цветной порошок создают общий праздник.</p>
-            <p>Можно прийти с друзьями или познакомиться с новыми людьми прямо на площадке. Главное — быть готовым к ярким кадрам и одежде, на которой останется история этого дня.</p>
-          </div>
-          <div class="photo-stack" aria-label="Фотографии фестиваля">
-            <figure class="photo photo-back"><img src="assets/images/festival.jpg" alt="Участники фестиваля среди разноцветных облаков порошка" loading="lazy"></figure>
-            <figure class="photo photo-front"><img src="assets/images/festival.jpg" alt="Толпа на фестивале красок" loading="lazy"></figure>
-            <span class="spark" aria-hidden="true">✳</span>
-          </div>
-        </div>
-      </section>
-
-      <section class="section shell" id="events" aria-labelledby="events-title">
-        <div class="section-heading">
-          <div><p class="kicker">Впечатления</p><h2 id="events-title">События</h2></div>
-          <p>Три повода оказаться внутри праздника, а не наблюдать со стороны.</p>
-        </div>
-        <div class="card-grid">
-          <article class="card">
-            <img src="assets/images/powder.jpg" alt="Облако цветного порошка" loading="lazy">
-            <div class="card-body"><span class="tag">Общий праздник</span><h3>Зал красок</h3><p>Синхронный запуск цветного порошка объединяет всю площадку в одну яркую картину.</p><a class="text-link" href="#what">Смотреть программу <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="card">
-            <img src="assets/images/festival.jpg" alt="Участники фестиваля поднимают руки" loading="lazy">
-            <div class="card-body"><span class="tag">Музыка</span><h3>Живая сцена</h3><p>Музыка задаёт ритм дня: от первых встреч до общего финального танца.</p><a class="text-link" href="#what">Смотреть программу <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="card">
-            <img src="assets/images/wall.jpg" alt="Плакаты фестиваля на стене" loading="lazy">
-            <div class="card-body"><span class="tag">Вместе</span><h3>Творческие зоны</h3><p>Фотографии, рисунки и фирменная графика помогают унести часть фестиваля с собой.</p><a class="text-link" href="#what">Смотреть программу <span aria-hidden="true">↗</span></a></div>
-          </article>
-        </div>
-      </section>
-
-      <section class="merch" id="merch" aria-labelledby="merch-title">
-        <div class="shell">
-          <div class="section-heading">
-            <div><p class="kicker">Фирменная коллекция</p><h2 id="merch-title">Мерч</h2></div>
-            <p>Знак, флаги и CMYK-графика переходят с экрана на вещи.</p>
-          </div>
-          <div class="merch-layout">
-            <figure class="merch-photo"><img src="assets/images/merch.jpg" alt="Шоппер, стакан, стикеры и бейдж с айдентикой Парада цвета" loading="lazy"></figure>
-            <div class="merch-list">
-              <article><span>01</span><div><h3>Шоппер</h3><p>Большой росчерк на кремовой основе.</p></div></article>
-              <article><span>02</span><div><h3>Стакан</h3><p>Знак фестиваля из четырёх кругов.</p></div></article>
-              <article><span>03</span><div><h3>Бейдж участника</h3><p>Фирменная графика и цветной шнурок.</p></div></article>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer" id="contacts">
-      <div class="shell footer-grid">
-        <div class="footer-title"><p class="kicker">До встречи в цвете</p><h2>ПАРАД<br>ЦВЕТА</h2></div>
-        <div>
-          <h3>О проекте</h3>
-          <p>Концепт фестиваля: проведение события и продажа билетов не планируются.</p>
-          <a class="text-link" href="https://figma.com/design/zFGCJKaBusfMvKccvAeMMx/Shanayev">Макет в Figma <span aria-hidden="true">↗</span></a>
-        </div>
-        <div>
-          <h3>Об авторе</h3>
-          <p>Учебный проект Эмиля Шанаева<br>Группа БРИЦП262<br>1 модуль, 2026</p>
-          <a class="text-link" href="https://github.com/emil28092005/Design_HSE_Study/tree/gh-pages/color-parade">Код на GitHub <span aria-hidden="true">↗</span></a>
-        </div>
+    <section class="merch" id="merch" aria-labelledby="goods">
+      <div class="pick">
+        <h2 id="goods">Мерч</h2>
+        <p>Шоппер с рисунком флага, стакан со&nbsp;знаком фестиваля и&nbsp;бейдж на&nbsp;шнурке в&nbsp;тон.</p>
+        <fieldset>
+          <legend>Выбери цвет набора</legend>
+          <label>
+            <input type="radio" name="tone" value="cyan" checked>
+            <span class="sr">Голубой</span>
+          </label>
+          <label>
+            <input type="radio" name="tone" value="magenta">
+            <span class="sr">Розовый</span>
+          </label>
+          <label>
+            <input type="radio" name="tone" value="yellow">
+            <span class="sr">Жёлтый</span>
+          </label>
+        </fieldset>
       </div>
-      <div class="shell footer-bottom"><span>Фестиваль музыки, общения и ярких красок</span><a href="#top">Наверх ↑</a></div>
-    </footer>
-  </div>
+      <svg class="collection" viewBox="0 0 760 590" role="img" aria-label="Шоппер с рисунком флага, стакан со знаком фестиваля и бейдж на шнурке">
+        <defs>
+          <pattern id="screen" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(35)">
+            <circle cx="3.5" cy="3.5" r="1.9"/>
+          </pattern>
+          <pattern id="diag" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(42)">
+            <path d="M0 0V5" stroke="#000" stroke-width="2"/>
+          </pattern>
+          <clipPath id="print"><path d="M123 275L397 271L388 474L128 480Z"/></clipPath>
+          <g id="sign" stroke="none">
+            <circle cx="31" cy="38" r="25" fill="#00aeef"/>
+            <circle cx="89" cy="38" r="25" fill="#ec008c"/>
+            <circle cx="60" cy="82" r="25" fill="#fff200"/>
+            <circle cx="60" cy="60" r="23" fill="#000"/>
+          </g>
+        </defs>
+        <!-- Шоппер -->
+        <g transform="rotate(-10 260 320)" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+          <path fill="#fff" d="M82 221Q249 189 429 217L290 329Z"/>
+          <path fill="url(#screen)" d="M82 221Q249 189 429 217L290 329Z"/>
+          <path fill="currentColor" d="M171 234C151 -11 346 -61 342 224L311 225C310 6 192 29 205 228Z"/>
+          <path fill="currentColor" d="M154 224C128 8 327 -42 325 225L305 250C312 21 172 35 187 222Z"/>
+          <path fill="url(#screen)" stroke="none" d="M306 218Q313 70 231 75C295 39 338 191 319 217Z"/>
+          <path d="M79 219L436 216L427 337L435 433L423 515L400 557L105 552L81 530L79 504L86 472L74 398L80 350Z"/>
+          <path fill="currentColor" d="M76 217L428 213L413 361L421 398L411 518L389 541L100 537L84 509L87 476L76 445L80 401L73 344L82 287Z"/>
+          <path fill="#fff" d="M96 247L407 239L399 335L407 405L399 504L121 509L107 450L110 430L96 393L101 327Z"/>
+          <path fill="url(#screen)" stroke="none" d="M100 259L135 268L125 352L149 393L119 423L153 502L126 503L112 456L115 433L101 391L105 316Z M397 290L377 401L390 460L342 503L396 501L404 413Z"/>
+          <g clip-path="url(#print)">
+            <image href="assets/images/flag_2_scribble.png" x="123" y="272" width="274" height="202" transform="rotate(-1 256 370)"/>
+          </g>
+          <path d="M90 228L412 225M101 520L393 523M98 508L83 338" fill="none" stroke-width="2.6" stroke-dasharray="8 6"/>
+          <path d="M84 288L120 321L82 304ZM85 466L115 483L89 477ZM411 326L370 365L409 340ZM402 257L358 261L392 247Z" stroke="none"/>
+        </g>
+        <!-- Шнурок и бейдж -->
+        <g transform="translate(468 2) rotate(14 136 182) scale(.88)" stroke="#000" stroke-width="5" stroke-linejoin="round">
+          <path d="M109 246C28 103 58 23 190 24C321 25 238 130 119 264L109 246Z" fill="none" stroke-width="30"/>
+          <path d="M109 246C28 103 58 23 190 24C321 25 238 130 119 264" fill="none" stroke="currentColor" stroke-width="20"/>
+          <path d="M72 90Q80 27 186 17L172 35Q101 40 79 109Z M125 226L155 199L132 221L118 252Z" fill="url(#screen)" stroke="none"/>
+          <path fill="#fff" d="M108 235L130 242L116 278L97 270Z"/>
+          <path d="M108 251L113 260" fill="none"/>
+          <rect x="14" y="265" width="175" height="122" rx="7"/>
+          <rect x="10" y="258" width="175" height="122" rx="7" fill="currentColor"/>
+          <rect x="23" y="273" width="149" height="92" rx="4" fill="#fff"/>
+          <path d="M88 260H116L112 283H91Z" fill="#fff" stroke-width="4"/>
+          <path d="M145 288V352M152 288V352M158 288V352" stroke-width="3"/>
+          <path fill="url(#diag)" d="M120 287H135V352H120Z" stroke-width="1"/>
+          <text x="35" y="319" font-size="21" font-weight="900" letter-spacing="-.7" stroke="none">ПАРАД<tspan x="35" y="342">ЦВЕТА</tspan></text>
+        </g>
+        <!-- Стакан -->
+        <g transform="translate(340 318) rotate(9 104 135)" stroke="#000" stroke-width="6" stroke-linejoin="round">
+          <path stroke="#fff" stroke-width="17" d="M4 29Q110 1 213 28L184 218Q123 252 31 230Z"/>
+          <path fill="currentColor" d="M9 35Q95 70 209 36L185 223Q116 261 33 231Z"/>
+          <path fill="#fff" d="M14 74Q115 109 203 69L188 191Q115 228 30 194Z"/>
+          <path fill="url(#screen)" stroke="none" d="M139 55L170 231L188 221L207 42Z"/>
+          <path d="M21 43L25 82L38 86L31 52Z" stroke="none"/>
+          <use href="#sign" x="47" y="88"/>
+          <path fill="#fff" d="M2 26Q100 51 216 24L215 47Q110 76 3 47Z"/>
+          <ellipse fill="#fff" cx="109" cy="25" rx="107" ry="21"/>
+          <path d="M30 26Q107 9 185 24Q122 42 30 26Z" stroke="none"/>
+        </g>
+        <path d="M40 163L11 145L19 137ZM56 148L44 104L55 101ZM73 153L78 117L87 119ZM657 232L697 195L701 208ZM664 252L722 247L720 261ZM652 275L683 287L674 296Z" fill="#000"/>
+        <path d="M540 512L581 464L577 496L614 481L553 557L558 517Z" fill="#fff200"/>
+        <circle cx="372" cy="99" r="13" fill="#ec008c"/>
+        <path d="M62 57L107 49L102 71L63 76Z M620 427L655 430L655 451L614 450Z" fill="#00aeef"/>
+      </svg>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="#top" aria-label="Парад цвета, в начало">
+      <svg class="mark" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="31" cy="38" r="25" fill="#00aeef"/>
+        <circle cx="89" cy="38" r="25" fill="#ec008c"/>
+        <circle cx="60" cy="82" r="25" fill="#fff200"/>
+        <circle cx="60" cy="60" r="23" stroke="#fff" stroke-width="4"/>
+      </svg>
+      <span>Парад<br>цвета</span>
+    </a>
+    <p>Учебный проект Эмиля Шанаева.<br>Фестиваль вымышленный, билеты не&nbsp;продаются.</p>
+    <a class="back" href="#top">Наверх
+      <svg width="22" height="22" viewBox="0 0 28 28" aria-hidden="true">
+        <path d="M14 26V4M4 14L14 4L24 14" fill="none" stroke="currentColor" stroke-width="2.7"/>
+      </svg>
+    </a>
+  </footer>
 </body>
 </html>
